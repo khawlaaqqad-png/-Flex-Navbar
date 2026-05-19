@@ -1,0 +1,39 @@
+.nav {
+    background-color: dimgray;
+    display: flex;
+    padding: 5px 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-title{
+    color: white;
+    font-size: 50px;
+}
+
+.nav-links {
+    font-size: 40px ;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none; 
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: darkgray;
+}
+
+.nav-links a.active {
+    color: white;
+}
+
+.btn {
+    color: white;
+    font-size: 30px;
+    width: 150px;
+    height: 60px;
+    background-color: darkturquoise;
+    border: 3px solid black;
+    box-shadow: 5px 5px 10px black;
+}
